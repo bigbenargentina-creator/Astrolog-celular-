@@ -1,0 +1,4 @@
+// ARCHIVO FALSO (b): todavía no es el real.
+// Para qué sirve: pantalla de eclipses, lunas, estrellas, exoplanetas.
+// Se completa en la Fase 8.
+// Cuando esté listo: se reemplaza por 'Extras.tsx' (sin la (b)) y se borra este.
