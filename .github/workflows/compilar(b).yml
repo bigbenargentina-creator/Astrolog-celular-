@@ -1,4 +1,0 @@
-# ARCHIVO FALSO (b): todavía no es el real.
-# Para qué sirve: compilación automática a WebAssembly en GitHub Actions.
-# Se completa en la Fase 1.
-# Cuando esté listo: se reemplaza por 'compilar.yml' (sin la (b)) y se borra este.
