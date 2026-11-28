@@ -1,1 +1,0 @@
-más delete que antes
