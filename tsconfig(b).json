@@ -1,6 +1,0 @@
-{
-  "_falso": "ARCHIVO FALSO (b): todavía no es el real.",
-  "_sirve_para": "configuración de TypeScript",
-  "_fase": 2,
-  "_cuando_este_listo": "Cuando esté listo: se reemplaza por 'tsconfig.json' (sin la (b)) y se borra este."
-}
