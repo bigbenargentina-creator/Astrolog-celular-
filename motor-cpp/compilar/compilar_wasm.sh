@@ -8,7 +8,7 @@ B="$AQUI/../_build/wasm"
 SALIDA="$RAIZ/public/motor"
 command -v emcc >/dev/null || { echo "ERROR: emcc no esta disponible (instalar/activar Emscripten)"; exit 1; }
 
-"$AQUI/../parches/apagar_windows_y_graficos.sh" "$B"
+bash "$AQUI/../parches/apagar_windows_y_graficos.sh" "$B"
 rm -f "$B/test_api.cpp"
 mkdir -p "$SALIDA"
 

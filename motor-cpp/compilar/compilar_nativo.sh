@@ -5,7 +5,7 @@
 set -e
 AQUI="$(cd "$(dirname "$0")" && pwd)"
 B="$AQUI/../_build/nativo"
-"$AQUI/../parches/apagar_windows_y_graficos.sh" "$B"
+bash "$AQUI/../parches/apagar_windows_y_graficos.sh" "$B"
 cd "$B"
 F="-O1 -w -Wno-write-strings -Wno-narrowing -Wno-comment"
 for f in *.cpp; do
